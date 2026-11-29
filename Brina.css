@@ -1,3 +1,5 @@
+/* ——— FIRMA ——— */
+
 .brina-border {width: 363px; height: 213px; margin: auto; position: relative; border: 7px solid #D4E3DB; outline: 1px solid #95BAA6;}
 
 
@@ -11,3 +13,827 @@
 
 
 .brina-quo2 {width: 350px; padding-top: 85px; font-family: 'Romanesco'; color: #B8D1C4; font-weight: 700; font-size: 22px; text-align: center; letter-spacing: 1px; word-spacing: 3px; text-shadow: 2px 2px 5px #2C3D49; text-transform: normalcase;}
+
+  
+
+  
+/* ——— CRONOLOGÍA ——— */
+  
+  
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Playfair+Display:wght@500;600&display=swap');
+
+.sf-hbookshelf-wrap {
+  max-width: 680px;
+  margin: 25px auto;
+  padding: 32px 26px 36px;
+  background-color: #ead8c6 !important;
+  background-image: linear-gradient(165deg, #faf4ee 0%, #f1e4d6 45%, #e3cbb5 100%) !important;
+  border: 1px solid rgba(166, 184, 196, 0.38);
+  border-radius: 20px;
+  box-shadow: 0 18px 40px rgba(140, 120, 100, 0.12);
+  font-family: 'Cormorant Garamond', Georgia, serif !important;
+  color: #4a453f !important;
+  position: relative;
+  box-sizing: border-box;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.sf-hbookshelf-wrap * {
+  box-sizing: border-box;
+}
+
+.sf-hb-header {
+  text-align: center;
+  margin-bottom: 20px;
+  padding-bottom: 16px;
+  border-bottom: 1px dashed rgba(166, 184, 196, 0.5);
+}
+
+.sf-hb-tag {
+  display: inline-block;
+  font-size: 10px;
+  letter-spacing: 2.2px;
+  text-transform: uppercase;
+  color: #546673 !important;
+  background-color: #dce6ec !important;
+  background-image: none !important;
+  padding: 4px 12px;
+  border-radius: 20px;
+  margin-bottom: 8px;
+  font-family: 'Cormorant Garamond', Georgia, serif !important;
+}
+
+.sf-hb-title {
+  font-family: 'Playfair Display', Georgia, serif !important;
+  font-size: 28px;
+  font-weight: 600;
+  color: #455662 !important;
+  margin: 0 0 4px;
+  letter-spacing: 0.8px;
+}
+
+.sf-hb-sub {
+  font-family: 'Cormorant Garamond', Georgia, serif !important;
+  font-size: 16px;
+  font-style: italic;
+  color: #617380 !important;
+  margin: 0;
+}
+
+/* ——— PESTAÑAS ——— */
+.sf-hb-radio {
+  display: none;
+}
+
+.sf-hb-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.sf-hb-tab {
+  cursor: pointer;
+  padding: 6px 18px;
+  border-radius: 16px;
+  font-family: 'Playfair Display', Georgia, serif !important;
+  font-size: 13px;
+  letter-spacing: 0.7px;
+  color: #455662 !important;
+  background-color: rgba(255, 250, 245, 0.78) !important;
+  border: 1px solid rgba(166, 184, 196, 0.55);
+  transition: all 0.25s ease;
+  user-select: none;
+}
+
+#sf-tble-leyendo:checked ~ .sf-hb-tabs label[for="sf-tble-leyendo"],
+#sf-tble-leidos:checked ~ .sf-hb-tabs label[for="sf-tble-leidos"] {
+  background-color: #455662 !important;
+  color: #faf4ee !important;
+  border-color: #455662;
+  box-shadow: 0 4px 10px rgba(69, 86, 98, 0.2);
+}
+
+.sf-hb-panel {
+  display: none;
+}
+
+#sf-tble-leyendo:checked ~ .sf-hb-panels .sf-hpanel--leyendo {
+  display: block;
+}
+
+#sf-tble-leidos:checked ~ .sf-hb-panels .sf-hpanel--leidos {
+  display: block;
+}
+
+/* ——— LISTA DE LIBROS ——— */
+.sf-hb-list {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 11px;
+  position: relative;
+}
+
+/* ——— LOMO REALISTA ——— */
+.sf-real-hbook {
+  width: 100%;
+  max-width: 560px;
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 54px;
+  padding: 10px 14px 10px 16px;
+  border-radius: 4px 7px 6px 3px;
+  box-shadow:
+    0 6px 14px rgba(35, 22, 12, 0.24),
+    0 2px 4px rgba(25, 15, 8, 0.15),
+    inset 0 1px 0 rgba(255, 248, 238, 0.22),
+    inset 0 -2px 3px rgba(15, 8, 4, 0.35);
+  transition:
+    transform 0.34s cubic-bezier(0.22, 0.78, 0.28, 1),
+    box-shadow 0.34s cubic-bezier(0.22, 0.78, 0.28, 1);
+  overflow: hidden;
+  will-change: transform;
+}
+
+/* Variaciones de grosor en la pila */
+.sf-real-hbook.sf-hb--thin {
+  min-height: 46px;
+  padding: 7px 14px 7px 16px;
+}
+
+.sf-real-hbook.sf-hb--thin .sf-hb-divider {
+  height: 22px;
+}
+
+.sf-real-hbook.sf-hb--thin .sf-hb-date {
+  padding: 4px 4px;
+}
+
+.sf-real-hbook.sf-hb--thick {
+  min-height: 66px;
+  padding: 14px 15px 14px 17px;
+}
+
+.sf-real-hbook.sf-hb--thick .sf-hb-divider {
+  height: 36px;
+}
+
+.sf-real-hbook.sf-hb--thick .sf-hb-date {
+  padding: 7px 4px;
+}
+
+/* Textura de tela */
+.sf-real-hbook::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(180deg,
+      rgba(255, 250, 242, 0.17) 0%,
+      rgba(255, 250, 242, 0.05) 26%,
+      transparent 52%,
+      rgba(10, 6, 3, 0.16) 100%),
+
+    linear-gradient(90deg,
+      rgba(0, 0, 0, 0.18) 0%,
+      rgba(0, 0, 0, 0.08) 6%,
+      transparent 16%),
+
+    linear-gradient(180deg,
+      rgba(0, 0, 0, 0.14) 0%,
+      transparent 8%),
+    linear-gradient(0deg,
+      rgba(0, 0, 0, 0.15) 0%,
+      transparent 9%),
+
+    linear-gradient(120deg,
+      transparent 0%,
+      transparent 40%,
+      rgba(255, 250, 242, 0.05) 44%,
+      transparent 49%),
+    linear-gradient(70deg,
+      transparent 0%,
+      transparent 55%,
+      rgba(0, 0, 0, 0.06) 60%,
+      transparent 66%),
+
+    repeating-linear-gradient(
+      0deg,
+      rgba(255, 250, 242, 0.045) 0px,
+      rgba(255, 250, 242, 0.045) 1px,
+      transparent 1px,
+      transparent 3px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      rgba(0, 0, 0, 0.048) 0px,
+      rgba(0, 0, 0, 0.048) 1px,
+      transparent 1px,
+      transparent 3px
+    ),
+    repeating-linear-gradient(
+      45deg,
+      rgba(255, 250, 242, 0.028) 0px,
+      rgba(255, 250, 242, 0.028) 1px,
+      transparent 1px,
+      transparent 4px
+    ),
+    repeating-linear-gradient(
+      -45deg,
+      rgba(0, 0, 0, 0.032) 0px,
+      rgba(0, 0, 0, 0.032) 1px,
+      transparent 1px,
+      transparent 4px
+    );
+  pointer-events: none;
+  border-radius: inherit;
+  z-index: 0;
+}
+
+/* Canto de páginas realista (derecha) */
+.sf-real-hbook::after {
+  content: "";
+  position: relative;
+  width: 8px;
+  align-self: stretch;
+  margin-left: 3px;
+  border-radius: 0 3px 3px 0;
+  background:
+    linear-gradient(90deg,
+      rgba(40, 25, 12, 0.35) 0%,
+      rgba(40, 25, 12, 0.08) 40%,
+      transparent 100%),
+    repeating-linear-gradient(
+      0deg,
+      #f2e8d6 0px,
+      #f2e8d6 1.8px,
+      #e0d0b8 1.8px,
+      #e0d0b8 3.2px,
+      #d4c2a6 3.2px,
+      #d4c2a6 4.5px
+    );
+  box-shadow:
+    inset 1px 0 2px rgba(30, 18, 8, 0.25),
+    1px 0 2px rgba(0, 0, 0, 0.08);
+  flex-shrink: 0;
+  z-index: 2;
+}
+
+.sf-real-hbook.sf-hb--thin::after {
+  width: 6px;
+}
+
+.sf-real-hbook.sf-hb--thick::after {
+  width: 10px;
+}
+
+/* Hover */
+.sf-real-hbook:hover {
+  z-index: 10;
+  transform: translate3d(14px, -1.5px, 0) rotate(-0.35deg);
+  box-shadow:
+    -6px 14px 26px rgba(30, 18, 10, 0.36),
+    0 4px 8px rgba(20, 12, 6, 0.22),
+    inset 0 1px 0 rgba(255, 248, 238, 0.28),
+    inset 0 -2px 3px rgba(15, 8, 4, 0.4);
+}
+
+/* ——— COLORES DE LOMO ——— */
+.sf-hb--noir {
+  background: linear-gradient(180deg, #2a2a2e 0%, #35353a 45%, #1c1c20 100%) !important;
+  color: #f4f2ee !important;
+}
+.sf-hb--charcoal {
+  background: linear-gradient(180deg, #4a4d52 0%, #585c62 45%, #36393e 100%) !important;
+  color: #f5f6f7 !important;
+}
+.sf-hb--crimson {
+  background: linear-gradient(180deg, #723838 0%, #864646 45%, #5a2a2a 100%) !important;
+  color: #fbf4f4 !important;
+}
+.sf-hb--forest {
+  background: linear-gradient(180deg, #3d5a4e 0%, #4c6d5e 45%, #2e453b 100%) !important;
+  color: #f3f7f5 !important;
+}
+.sf-hb--violet {
+  background: linear-gradient(180deg, #56445f 0%, #675372 45%, #42344a 100%) !important;
+  color: #f7f4f9 !important;
+}
+.sf-hb--rust {
+  background: linear-gradient(180deg, #80503a 0%, #945d44 45%, #643d2b 100%) !important;
+  color: #fbf5f2 !important;
+}
+.sf-hb--ochre {
+  background: linear-gradient(180deg, #7e6230 0%, #93743a 45%, #624c24 100%) !important;
+  color: #fbf7ef !important;
+}
+
+/* Sello de fecha */
+.sf-hb-date {
+  width: 52px;
+  min-width: 52px;
+  padding: 5px 4px;
+  border-radius: 5px;
+  background-color: rgba(247, 239, 226, 0.1) !important;
+  border: 1px solid rgba(247, 239, 226, 0.25);
+  text-align: center;
+  line-height: 1.08;
+  flex-shrink: 0;
+  position: relative;
+  z-index: 2;
+}
+
+.sf-hb-day {
+  display: block;
+  font-family: 'Playfair Display', Georgia, serif !important;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  text-shadow: 0 1px 2px rgba(10, 6, 3, 0.5);
+}
+
+.sf-hb-month {
+  display: block;
+  font-size: 9.5px;
+  letter-spacing: 1px;
+  opacity: 0.9;
+  margin-top: 2px;
+  text-shadow: 0 1px 1px rgba(10, 6, 3, 0.45);
+}
+
+/* Nervadura */
+.sf-hb-divider {
+  width: 4px;
+  height: 28px;
+  border-left: 1px solid rgba(247, 239, 226, 0.28);
+  border-right: 1px solid rgba(15, 8, 4, 0.4);
+  flex-shrink: 0;
+  position: relative;
+  z-index: 2;
+}
+
+.sf-hb-mark {
+  font-size: 11px;
+  line-height: 1;
+  opacity: 0.88;
+  flex-shrink: 0;
+  position: relative;
+  z-index: 2;
+  text-shadow: 0 1px 2px rgba(10, 6, 3, 0.5);
+}
+
+.sf-hb-info {
+  flex: 1;
+  min-width: 0;
+  position: relative;
+  z-index: 2;
+}
+
+.sf-hb-book-title {
+  font-family: 'Playfair Display', Georgia, serif !important;
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+  margin: 0 0 2px;
+  line-height: 1.22;
+  text-shadow: 0 1px 2px rgba(10, 6, 3, 0.5);
+}
+
+.sf-hb-partner {
+  font-size: 13px;
+  font-style: italic;
+  opacity: 0.92;
+  margin: 0;
+  line-height: 1.25;
+  text-shadow: 0 1px 1px rgba(10, 6, 3, 0.4);
+}
+
+.sf-hb-partner strong {
+  font-style: normal;
+  font-weight: 600;
+}
+
+/* Botón */
+.sf-hb-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 5px 12px;
+  border-radius: 7px;
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.75px;
+  text-transform: uppercase;
+  text-decoration: none !important;
+  color: #455662 !important;
+  background-color: #fffaf5 !important;
+  border: 1px solid rgba(247, 239, 226, 0.45);
+  box-shadow: 0 2px 5px rgba(18, 11, 6, 0.25);
+  white-space: nowrap;
+  flex-shrink: 0;
+  position: relative;
+  z-index: 2;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.sf-hb-btn:hover {
+  background-color: #f1e4d6 !important;
+  transform: translateY(-1px);
+}
+
+.sf-hb-footer {
+  margin-top: 22px;
+  text-align: center;
+  font-family: 'Cormorant Garamond', Georgia, serif !important;
+  font-size: 14px;
+  font-style: italic;
+  color: #617380 !important;
+}
+
+@media (max-width: 520px) {
+  .sf-real-hbook {
+    max-width: 100%;
+    flex-wrap: wrap;
+    padding: 10px 11px 10px 13px;
+  }
+  .sf-real-hbook.sf-hb--thin {
+    padding: 7px 11px 7px 13px;
+  }
+  .sf-real-hbook.sf-hb--thick {
+    padding: 13px 11px 13px 13px;
+  }
+  .sf-real-hbook:hover {
+    transform: translate3d(6px, -1px, 0);
+  }
+  .sf-real-hbook::after {
+    display: none;
+  }
+  .sf-hb-btn {
+    width: 100%;
+    margin-top: 5px;
+  }
+}
+
+
+/* ——— RELACIONES ——— */
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Playfair+Display:wght@500;600&display=swap');
+
+.sf-bookmarks-wrap {
+  max-width: 680px;
+  margin: 25px auto;
+  padding: 32px 26px 38px;
+  background-color: #ead8c6 !important;
+  background-image: linear-gradient(165deg, #faf4ee 0%, #f1e4d6 45%, #e3cbb5 100%) !important;
+  border: 1px solid rgba(166, 184, 196, 0.38);
+  border-radius: 20px;
+  box-shadow: 0 18px 40px rgba(140, 120, 100, 0.12);
+  font-family: 'Cormorant Garamond', Georgia, serif !important;
+  color: #4a453f !important;
+  position: relative;
+  box-sizing: border-box;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.sf-bookmarks-wrap * {
+  box-sizing: border-box;
+}
+
+/* ——— CABECERA ——— */
+.sf-bm-header {
+  text-align: center;
+  margin-bottom: 28px;
+  padding-bottom: 16px;
+  border-bottom: 1px dashed rgba(166, 184, 196, 0.5);
+}
+
+.sf-bm-tag {
+  display: inline-block;
+  font-size: 10px;
+  letter-spacing: 2.2px;
+  text-transform: uppercase;
+  color: #546673 !important;
+  background-color: #dce6ec !important;
+  background-image: none !important;
+  padding: 4px 12px;
+  border-radius: 20px;
+  margin-bottom: 8px;
+  font-family: 'Cormorant Garamond', Georgia, serif !important;
+}
+
+.sf-bm-title {
+  font-family: 'Playfair Display', Georgia, serif !important;
+  font-size: 28px;
+  font-weight: 600;
+  color: #455662 !important;
+  margin: 0 0 4px;
+  letter-spacing: 0.8px;
+}
+
+.sf-bm-sub {
+  font-family: 'Cormorant Garamond', Georgia, serif !important;
+  font-size: 16px;
+  font-style: italic;
+  color: #617380 !important;
+  margin: 0;
+}
+
+/* ——— VITRINA DE MARCALIBROS VERTICALES ——— */
+.sf-bm-shelf {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px 16px;
+  align-items: start;
+}
+
+.sf-bm-card-box {
+  position: relative;
+  filter: drop-shadow(0 8px 14px rgba(55, 40, 25, 0.18));
+  transition: transform 0.35s cubic-bezier(0.22, 0.78, 0.28, 1);
+}
+
+.sf-bm-card-box:hover {
+  transform: translateY(-7px);
+}
+
+/* ——— MARCALIBROS VERTICAL CON BORDES REDONDEADOS Y COLA DE GOLONDRINA ——— */
+.sf-bm-strip {
+  position: relative;
+  padding: 28px 14px 36px;
+  text-align: center;
+  border-radius: 18px;
+  background: linear-gradient(180deg, var(--grp-top, #6b727a) 0%, var(--grp-mid, #575d64) 60%, var(--grp-bot, #43484e) 100%) !important;
+  color: var(--grp-text, #f7f8fa) !important;
+  clip-path: polygon(
+    0% 0%,
+    100% 0%,
+    100% calc(100% - 22px),
+    72% calc(100% - 8px),
+    50% 100%,
+    28% calc(100% - 8px),
+    0% calc(100% - 22px)
+  );
+  box-shadow: inset 0 1px 0 rgba(255, 250, 242, 0.35);
+}
+
+/* ——— COLORES POR GRUPO ——— */
+.sf-bm-card-box[data-grupo="Cele"] {
+  --grp-top: #d9a093;
+  --grp-mid: #c8897b;
+  --grp-bot: #ad7063;
+  --grp-text: #fff9f7;
+}
+
+.sf-bm-card-box[data-grupo="Cito"] {
+  --grp-top: #dfb089;
+  --grp-mid: #ce996e;
+  --grp-bot: #b57f55;
+  --grp-text: #fffaf5;
+}
+
+.sf-bm-card-box[data-grupo="Crimi"] {
+  --grp-top: #8f3d38;
+  --grp-mid: #742d29;
+  --grp-bot: #591f1c;
+  --grp-text: #fcf5f4;
+}
+
+.sf-bm-card-box[data-grupo="Edu"] {
+  --grp-top: #a799be;
+  --grp-mid: #9081a8;
+  --grp-bot: #76678e;
+  --grp-text: #faf8fd;
+}
+
+.sf-bm-card-box[data-grupo="Just"] {
+  --grp-top: #729ec2;
+  --grp-mid: #5b87ab;
+  --grp-bot: #446e91;
+  --grp-text: #f6fafe;
+}
+
+.sf-bm-card-box[data-grupo="Sante"] {
+  --grp-top: #9cb5a5;
+  --grp-mid: #829e8c;
+  --grp-bot: #688372;
+  --grp-text: #f6faf7;
+}
+
+.sf-bm-card-box[data-grupo="Soci"] {
+  --grp-top: #d8c27c;
+  --grp-mid: #c5ad63;
+  --grp-bot: #aa9148;
+  --grp-text: #fffdf5;
+}
+
+.sf-bm-card-box[data-grupo="NPC"] {
+  --grp-top: #9c8672;
+  --grp-mid: #826e5b;
+  --grp-bot: #695747;
+  --grp-text: #fbf7f3;
+}
+
+/* Textura sutil de tela/papel */
+.sf-bm-strip::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(180deg,
+      rgba(255, 250, 242, 0.18) 0%,
+      transparent 30%,
+      rgba(12, 8, 4, 0.16) 100%),
+    repeating-linear-gradient(
+      0deg,
+      rgba(255, 250, 242, 0.035) 0px,
+      rgba(255, 250, 242, 0.035) 1px,
+      transparent 1px,
+      transparent 3px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      rgba(0, 0, 0, 0.03) 0px,
+      rgba(0, 0, 0, 0.03) 1px,
+      transparent 1px,
+      transparent 3px
+    );
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Línea fina interior siguiendo el borde y la cola de golondrina */
+.sf-bm-strip::after {
+  content: "";
+  position: absolute;
+  top: 7px;
+  left: 7px;
+  right: 7px;
+  bottom: 8px;
+  border-radius: 13px;
+  border: 1px solid rgba(255, 248, 238, 0.34);
+  clip-path: polygon(
+    0% 0%,
+    100% 0%,
+    100% calc(100% - 16px),
+    72% calc(100% - 6px),
+    50% calc(100% - 14px),
+    28% calc(100% - 6px),
+    0% calc(100% - 16px)
+  );
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* ——— LISTÓN Y BORLA SUPERIOR ——— */
+.sf-bm-tassel-wrap {
+  position: relative;
+  height: 16px;
+  display: flex;
+  justify-content: center;
+  margin-bottom: -2px;
+  z-index: 3;
+}
+
+.sf-bm-cord {
+  width: 2px;
+  height: 12px;
+  background-color: #617380;
+  position: relative;
+}
+
+.sf-bm-cord::before {
+  content: "";
+  position: absolute;
+  top: -4px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  border: 1.5px solid #455662;
+  background-color: #fffaf5;
+}
+
+.sf-bm-tassel {
+  position: absolute;
+  top: 9px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 10px;
+  height: 12px;
+  border-radius: 3px 3px 7px 7px;
+  background-color: #fffaf5;
+  border: 1px solid rgba(69, 86, 98, 0.35);
+  box-shadow: 0 2px 4px rgba(45, 32, 20, 0.16);
+}
+
+/* ——— CONTENIDO INTERIOR DEL MARCALIBROS ——— */
+.sf-bm-content {
+  position: relative;
+  z-index: 2;
+}
+
+.sf-bm-badges {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  margin-bottom: 10px;
+}
+
+.sf-bm-kind {
+  display: block;
+  font-family: 'Cormorant Garamond', Georgia, serif !important;
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+  opacity: 0.94;
+  line-height: 1.2;
+  text-shadow: 0 1px 2px rgba(10, 6, 3, 0.25);
+}
+
+/* FOTO DEL PERSONAJE */
+.sf-bm-photo-box {
+  width: 74px;
+  height: 74px;
+  margin: 0 auto 12px;
+  padding: 3px;
+  border-radius: 50%;
+  background-color: #fffaf5 !important;
+  box-shadow: 0 4px 10px rgba(15, 9, 4, 0.28);
+}
+
+.sf-bm-photo {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background-size: cover;
+  background-position: center top;
+  background-color: #dce6ec;
+}
+
+.sf-bm-person-name {
+  font-family: 'Playfair Display', Georgia, serif !important;
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0 0 8px;
+  line-height: 1.2;
+  text-shadow: 0 1px 2px rgba(10, 6, 3, 0.32);
+}
+
+.sf-bm-rule {
+  width: 28px;
+  height: 1px;
+  background-color: rgba(255, 248, 238, 0.42);
+  margin: 0 auto 9px;
+}
+
+.sf-bm-note {
+  font-family: 'Cormorant Garamond', Georgia, serif !important;
+  font-size: 13.5px;
+  font-style: italic;
+  line-height: 1.38;
+  margin: 0;
+  opacity: 0.96;
+  text-shadow: 0 1px 1px rgba(10, 6, 3, 0.25);
+}
+
+.sf-bm-footer {
+  margin-top: 24px;
+  text-align: center;
+  font-family: 'Cormorant Garamond', Georgia, serif !important;
+  font-size: 14px;
+  font-style: italic;
+  color: #617380 !important;
+}
+
+@media (max-width: 640px) {
+  .sf-bm-shelf {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px 14px;
+  }
+}
+
+@media (max-width: 440px) {
+  .sf-bm-shelf {
+    grid-template-columns: 1fr;
+    max-width: 240px;
+    margin: 0 auto;
+  }
+}
+
+
+            
+            
+
+  
